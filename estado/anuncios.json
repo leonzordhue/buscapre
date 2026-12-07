@@ -10,7 +10,7 @@
   "busca": "nintendo 3ds",
   "status": "removido",
   "desde": "2026-11-05 13:39",
-  "visto_em": "2026-12-07 10:45",
+  "visto_em": "2026-12-07 12:28",
   "checado_em": "2026-12-06 10:56",
   "saiu_em": "2026-12-06 10:57"
  },
@@ -100,7 +100,7 @@
   "busca": "game boy",
   "status": "removido",
   "desde": "2026-11-05 13:39",
-  "visto_em": "2026-12-07 10:45",
+  "visto_em": "2026-12-07 12:28",
   "checado_em": "2026-11-07 09:54",
   "saiu_em": "2026-11-07 09:56",
   "msg_id": "1570882801044164765",
@@ -149,7 +149,7 @@
   "busca": "nintendo 3ds",
   "status": "removido",
   "desde": "2026-11-05 13:45",
-  "visto_em": "2026-12-07 10:45",
+  "visto_em": "2026-12-07 12:28",
   "checado_em": "2026-11-29 11:30",
   "saiu_em": "2026-11-29 11:31"
  },
@@ -296,7 +296,7 @@
   "busca": "nintendo ds",
   "status": "removido",
   "desde": "2026-11-05 15:50",
-  "visto_em": "2026-12-07 10:45",
+  "visto_em": "2026-12-07 12:28",
   "checado_em": "2026-11-15 12:29",
   "msg_id": "1570882765937836135",
   "chat": "discord",
@@ -353,7 +353,7 @@
   "busca": "nintendo ds",
   "status": "removido",
   "desde": "2026-11-05 15:50",
-  "visto_em": "2026-12-07 10:45",
+  "visto_em": "2026-12-07 12:28",
   "checado_em": "2026-11-13 12:37",
   "saiu_em": "2026-11-13 12:38",
   "msg_id": "1570882771717455913",
@@ -1648,7 +1648,7 @@
   "busca": "ps2",
   "status": "removido",
   "desde": "2026-11-05 15:50",
-  "visto_em": "2026-12-07 10:45",
+  "visto_em": "2026-12-07 12:28",
   "msg_id": "1567929470713598067",
   "chat": "discord",
   "texto": "🆕 OLX · ps2\nPS2\n💰 R$ 250\n📍 Manaus, Praça 14 de Janeiro\nhttps://am.olx.com.br/regiao-de-manaus/games/consoles-de-video-game/ps2-1549439784",
@@ -1781,7 +1781,7 @@
   "busca": "ps2",
   "status": "removido",
   "desde": "2026-11-05 15:50",
-  "visto_em": "2026-12-07 10:45",
+  "visto_em": "2026-12-07 12:28",
   "msg_id": "1567929509703843931",
   "chat": "discord",
   "texto": "🆕 OLX · ps2\nPlaystation 2 FAT Silver Original\n💰 R$ 1.700\n📍 Manaus, Nova Cidade\nhttps://am.olx.com.br/regiao-de-manaus/games/consoles-de-video-game/playstation-2-fat-silver-original-1512402929",
@@ -3348,14 +3348,15 @@
   "img": "https://img.olx.com.br/images/71/715631223418145.jpg",
   "site": "OLX",
   "busca": "ps5",
-  "status": "ativo",
+  "status": "removido",
   "desde": "2026-11-06 15:38",
   "visto_em": "2026-11-10 17:23",
   "msg_id": "1568288565572669585",
   "chat": "discord",
   "texto": "🆕 OLX · ps5\nPLAYSTATION 5\n💰 R$ 4.000\n📍 Manaus, São Raimundo\nhttps://am.olx.com.br/regiao-de-manaus/games/consoles-de-video-game/playstation-5-1550815549",
   "foto": true,
-  "checado_em": "2026-12-07 09:11"
+  "checado_em": "2026-12-07 12:27",
+  "saiu_em": "2026-12-07 12:28"
  },
  "olx:1549616026": {
   "id": "olx:1549616026",
@@ -4914,7 +4915,7 @@
   "busca": "nintendo 3ds",
   "status": "ativo",
   "desde": "2026-11-08 16:23",
-  "visto_em": "2026-12-07 10:45",
+  "visto_em": "2026-12-07 12:28",
   "msg_id": "1569024524773498934",
   "chat": "discord",
   "texto": "🆕 OLX · nintendo 3ds\nNintendo 3DS Red [Nova Cidade]\n💰 R$ 1.850\n📍 Manaus, Nova Cidade\nhttps://am.olx.com.br/regiao-de-manaus/games/consoles-de-video-game/nintendo-3ds-red-nova-cidade-1551257425",
@@ -7658,7 +7659,7 @@
   "chat": "discord",
   "texto": "🆕 OLX · ps4\nPS4 Slim 500GB + 2 Controles\n💰 R$ 1.400\n📍 Manaus, Alvorada\nhttps://am.olx.com.br/regiao-de-manaus/games/consoles-de-video-game/ps4-slim-500gb-2-controles-1552046210",
   "foto": true,
-  "checado_em": "2026-12-07 08:56"
+  "checado_em": "2026-12-07 12:27"
  },
  "olx:1552038242": {
   "id": "olx:1552038242",
@@ -7676,7 +7677,7 @@
   "chat": "discord",
   "texto": "🆕 OLX · ps4\nPS4 SEMINOVO NA CAIXA\n💰 R$ 1.600\n📍 Manaus, São Lázaro\nhttps://am.olx.com.br/regiao-de-manaus/games/consoles-de-video-game/ps4-seminovo-na-caixa-1552038242",
   "foto": true,
-  "checado_em": "2026-12-07 08:56"
+  "checado_em": "2026-12-07 12:27"
  },
  "olx:1552036297": {
   "id": "olx:1552036297",
@@ -7732,7 +7733,7 @@
   "chat": "discord",
   "texto": "🆕 OLX · ps2\nPs2 fat branco japonês todo original\n💰 R$ 1.800\n📍 Manaus, Lago Azul\nhttps://am.olx.com.br/regiao-de-manaus/games/consoles-de-video-game/ps2-fat-branco-japones-todo-original-1508978055",
   "foto": true,
-  "checado_em": "2026-12-07 09:11"
+  "checado_em": "2026-12-07 12:28"
  },
  "olx:1533685625": {
   "id": "olx:1533685625",
@@ -7750,7 +7751,7 @@
   "chat": "discord",
   "texto": "🆕 OLX · ps2\nPs2 fat prata japones todo original de fabrica\n💰 R$ 2.000\n📍 Manaus, Lago Azul\nhttps://am.olx.com.br/regiao-de-manaus/games/consoles-de-video-game/ps2-fat-prata-japones-todo-original-de-fabrica-1533685625",
   "foto": true,
-  "checado_em": "2026-12-07 09:11"
+  "checado_em": "2026-12-07 12:28"
  },
  "olx:1552027114": {
   "id": "olx:1552027114",
@@ -7825,7 +7826,7 @@
   "chat": "discord",
   "texto": "🔥🔥🔥 OFERTA BOA · Xbox Series S 🔥🔥🔥\n(teto da tabela: R$ 1.500)\nOLX · ? TROCO XBOX ONE S POR XBOX SERIES S + VOLTA EM DINHEIRO\n💰 R$ 1.500\n📍 Manaus, Colônia Antônio Aleixo\nhttps://am.olx.com.br/regiao-de-manaus/games/consoles-de-video-game/troco-xbox-one-s-por-xbox-series-s-volta-em-dinheiro-1552058930",
   "foto": true,
-  "checado_em": "2026-12-07 09:11"
+  "checado_em": "2026-12-07 12:28"
  },
  "olx:1552067889": {
   "id": "olx:1552067889",
@@ -8008,12 +8009,12 @@
   "busca": "nintendo 3ds",
   "status": "ativo",
   "desde": "2026-11-11 19:38",
-  "visto_em": "2026-12-07 10:45",
+  "visto_em": "2026-12-07 12:28",
   "msg_id": "1570882779263148154",
   "chat": "discord",
   "texto": "🆕 OLX · nintendo ds lite\nNintendo 3 ds desbloqueado\n💰 R$ 1.300\n📍 Manaus, Nossa Senhora das Graças\nhttps://am.olx.com.br/regiao-de-manaus/games/consoles-de-video-game/nintendo-3-ds-desbloqueado-1552101115",
   "foto": true,
-  "checado_em": "2026-12-07 08:56"
+  "checado_em": "2026-12-07 12:27"
  },
  "olx:1552100086": {
   "id": "olx:1552100086",
@@ -8031,7 +8032,7 @@
   "chat": "discord",
   "texto": "🆕 OLX · ps5\nVende PlayStation 5 825GB\n💰 R$ 4.100\n📍 Manaus, São Geraldo\nhttps://am.olx.com.br/regiao-de-manaus/games/consoles-de-video-game/vende-playstation-5-825gb-1552100086",
   "foto": true,
-  "checado_em": "2026-12-07 08:56"
+  "checado_em": "2026-12-07 12:27"
  },
  "olx:1552099809": {
   "id": "olx:1552099809",
@@ -8049,7 +8050,7 @@
   "chat": "discord",
   "texto": "🆕 OLX · ps5\nPlaystation 5\n💰 R$ 4.050\n📍 Manaus, Tarumã-Açu\nhttps://am.olx.com.br/regiao-de-manaus/games/consoles-de-video-game/playstation-5-1552099809",
   "foto": true,
-  "checado_em": "2026-12-07 08:56"
+  "checado_em": "2026-12-07 12:27"
  },
  "olx:1552103595": {
   "id": "olx:1552103595",
@@ -8105,7 +8106,7 @@
   "chat": "discord",
   "texto": "🆕 OLX · ps4\nPS4 FAT\n💰 R$ 1.000\n📍 Manaus, Cidade de Deus\nhttps://am.olx.com.br/regiao-de-manaus/games/consoles-de-video-game/ps4-fat-1552118141",
   "foto": true,
-  "checado_em": "2026-12-07 08:56"
+  "checado_em": "2026-12-07 12:27"
  },
  "olx:1541166008": {
   "id": "olx:1541166008",
@@ -8161,7 +8162,7 @@
   "chat": "discord",
   "texto": "🆕 OLX · ps2\nPs2 semi novo\n💰 R$ 350\n📍 Manaus, Flores\nhttps://am.olx.com.br/regiao-de-manaus/games/consoles-de-video-game/ps2-semi-novo-1552131425",
   "foto": true,
-  "checado_em": "2026-12-07 08:56"
+  "checado_em": "2026-12-07 12:27"
  },
  "olx:1552143401": {
   "id": "olx:1552143401",
@@ -8217,7 +8218,7 @@
   "chat": "discord",
   "texto": "🆕 OLX · ps4\nPS4/Slim\n💰 R$ 1.350\n📍 Manaus, Compensa\nhttps://am.olx.com.br/regiao-de-manaus/games/consoles-de-video-game/ps4-slim-1552148904",
   "foto": true,
-  "checado_em": "2026-12-07 08:56"
+  "checado_em": "2026-12-07 12:27"
  },
  "olx:1552151958": {
   "id": "olx:1552151958",
@@ -8254,7 +8255,7 @@
   "chat": "discord",
   "texto": "🆕 OLX · ps2\nPs2 fat japonês branco original de fabrica\n💰 R$ 1.700\n📍 Manaus, Lago Azul\nhttps://am.olx.com.br/regiao-de-manaus/games/consoles-de-video-game/ps2-fat-japones-branco-original-de-fabrica-1552152597",
   "foto": true,
-  "checado_em": "2026-12-07 08:56"
+  "checado_em": "2026-12-07 12:27"
  },
  "olx:1552162275": {
   "id": "olx:1552162275",
@@ -8386,7 +8387,7 @@
   "chat": "discord",
   "texto": "🆕 OLX · ps4\nPs4\n💰 R$ 1.650\n📍 Manaus, Crespo\nhttps://am.olx.com.br/regiao-de-manaus/games/consoles-de-video-game/ps4-1552183111",
   "foto": true,
-  "checado_em": "2026-12-07 08:56"
+  "checado_em": "2026-12-07 12:27"
  },
  "olx:1552194958": {
   "id": "olx:1552194958",
@@ -8575,7 +8576,7 @@
   "chat": "discord",
   "texto": "🆕 OLX · ps4\nPlayStation 4\n💰 R$ 1.500\n📍 Manaus, Raiz\nhttps://am.olx.com.br/regiao-de-manaus/games/consoles-de-video-game/playstation-4-1552328658",
   "foto": true,
-  "checado_em": "2026-12-07 08:57"
+  "checado_em": "2026-12-07 12:27"
  },
  "olx:1552349254": {
   "id": "olx:1552349254",
@@ -8650,7 +8651,7 @@
   "chat": "discord",
   "texto": "🆕 OLX · ps4\nPS4 1.200R$(com Minecraft mk11 e fifa 25) \n💰 R$ 1.300\n📍 Manaus, Compensa\nhttps://am.olx.com.br/regiao-de-manaus/games/consoles-de-video-game/ps4-1-200r-com-minecraft-mk11-e-fifa-25-1552361957",
   "foto": true,
-  "checado_em": "2026-12-07 09:11"
+  "checado_em": "2026-12-07 12:28"
  },
  "olx:1552409714": {
   "id": "olx:1552409714",
@@ -8682,12 +8683,12 @@
   "busca": "nintendo 3ds",
   "status": "ativo",
   "desde": "2026-11-12 19:01",
-  "visto_em": "2026-12-07 10:45",
+  "visto_em": "2026-12-07 12:28",
   "msg_id": "1570513800925286411",
   "chat": "discord",
   "texto": "🆕 OLX · nintendo 3ds\n3Ds\n💰 R$ 1.300\n📍 Manaus, Alvorada\nhttps://am.olx.com.br/regiao-de-manaus/games/consoles-de-video-game/3ds-1552422237",
   "foto": true,
-  "checado_em": "2026-12-07 09:11"
+  "checado_em": "2026-12-07 12:28"
  },
  "olx:1552429697": {
   "id": "olx:1552429697",
@@ -8700,12 +8701,12 @@
   "busca": "nintendo ds",
   "status": "ativo",
   "desde": "2026-11-12 19:01",
-  "visto_em": "2026-12-07 10:45",
+  "visto_em": "2026-12-07 12:28",
   "msg_id": "1570882737785540632",
   "chat": "discord",
   "texto": "🆕 OLX · nintendo dsi\nNintendo dsi XL\n💰 R$ 500\n📍 Manaus, Santa Etelvina\nhttps://am.olx.com.br/regiao-de-manaus/games/consoles-de-video-game/nintendo-dsi-xl-1552429697",
   "foto": true,
-  "checado_em": "2026-12-07 09:11"
+  "checado_em": "2026-12-07 12:28"
  },
  "olx:1552423162": {
   "id": "olx:1552423162",
@@ -8723,7 +8724,7 @@
   "chat": "discord",
   "texto": "🆕 OLX · ps4\nPs4 pro e Ps4 Slim\n💰 R$ 4.200\n📍 Manaus, Cidade Nova\nhttps://am.olx.com.br/regiao-de-manaus/games/consoles-de-video-game/ps4-pro-e-ps4-slim-1552423162",
   "foto": true,
-  "checado_em": "2026-12-07 09:11"
+  "checado_em": "2026-12-07 12:28"
  },
  "olx:1380410739": {
   "id": "olx:1380410739",
@@ -9886,7 +9887,7 @@
   "busca": "nintendo 3ds",
   "status": "ativo",
   "desde": "2026-11-16 15:57",
-  "visto_em": "2026-12-07 10:45",
+  "visto_em": "2026-12-07 12:28",
   "msg_id": "1571917199684145305",
   "chat": "discord",
   "texto": "🚨🚨 URGENTE · NEW 3DS/2DS 🚨🚨\n🆕 OLX · nintendo 3ds\nNew 3DS XL Red - Desbloqueado 64GB\n💰 R$ 2.800\n📍 Manaus, Tarumã\nhttps://am.olx.com.br/regiao-de-manaus/games/consoles-de-video-game/new-3ds-xl-red-desbloqueado-64gb-1553383098",
@@ -9904,7 +9905,7 @@
   "busca": "nintendo 3ds",
   "status": "ativo",
   "desde": "2026-11-16 16:27",
-  "visto_em": "2026-12-07 10:45",
+  "visto_em": "2026-12-07 12:28",
   "msg_id": "1571924760877596815",
   "chat": "discord",
   "texto": "🚨🚨 URGENTE · NEW 3DS/2DS 🚨🚨\n🆕 OLX · nintendo 3ds\nNew Nintendo 3DS XL Vermelho Desbloqueado 64GB + Bag + Carregador Original\n💰 R$ 2.800\n📍 Manaus, Novo Aleixo\nhttps://am.olx.com.br/regiao-de-manaus/games/consoles-de-video-game/new-nintendo-3ds-xl-vermelho-desbloqueado-64gb-bag-carregador-original-1553411269",
@@ -10092,7 +10093,7 @@
   "busca": "nintendo 3ds",
   "status": "ativo",
   "desde": "2026-11-18 21:43",
-  "visto_em": "2026-12-07 10:45",
+  "visto_em": "2026-12-07 12:28",
   "msg_id": "1572729019433099428",
   "chat": "discord",
   "texto": "🆕 OLX · nintendo 3ds\nNintendo 3ds Old Black + 4 jogos Ds + Carregador\n💰 R$ 1.300\n📍 Manaus, Ponta Negra\nhttps://am.olx.com.br/regiao-de-manaus/games/jogos-de-video-game/nintendo-3ds-old-black-4-jogos-ds-carregador-1542097435",
@@ -10110,7 +10111,7 @@
   "busca": "nintendo 3ds",
   "status": "removido",
   "desde": "2026-11-18 21:43",
-  "visto_em": "2026-12-07 10:45",
+  "visto_em": "2026-12-07 12:28",
   "msg_id": "1572729027654062131",
   "chat": "discord",
   "texto": "🆕 OLX · nintendo 3ds\nPokémon e Jogos de 3ds\n💰 R$ 300\n📍 Manaus, Parque 10 de Novembro\nhttps://am.olx.com.br/regiao-de-manaus/games/jogos-de-video-game/pokemon-e-jogos-de-3ds-1538574908",
@@ -10186,7 +10187,7 @@
   "busca": "nintendo dsi",
   "status": "ativo",
   "desde": "2026-11-19 04:12",
-  "visto_em": "2026-12-07 10:45",
+  "visto_em": "2026-12-07 12:28",
   "msg_id": "1572826835253989559",
   "chat": "discord",
   "texto": "🆕 OLX · nintendo dsi\nVendo esse dsi xl desbloqueado\n💰 R$ 850\n📍 Manaus, Flores\nhttps://am.olx.com.br/regiao-de-manaus/games/consoles-de-video-game/vendo-esse-dsi-xl-desbloqueado-1554277859",
@@ -10412,7 +10413,7 @@
   "busca": "nintendo 3ds",
   "status": "ativo",
   "desde": "2026-11-21 03:27",
-  "visto_em": "2026-12-07 10:45",
+  "visto_em": "2026-12-07 12:28",
   "msg_id": "1573540344241324150",
   "chat": "discord",
   "texto": "🆕 OLX · nintendo 3ds\nVendo Nintendo 3DS Old\n💰 R$ 1.050\n📍 Manaus, Japiim\nhttps://am.olx.com.br/regiao-de-manaus/games/consoles-de-video-game/vendo-nintendo-3ds-old-1518638548",
@@ -10563,7 +10564,7 @@
   "busca": "game boy color",
   "status": "ativo",
   "desde": "2026-11-21 21:50",
-  "visto_em": "2026-12-07 10:45",
+  "visto_em": "2026-12-07 12:28",
   "msg_id": "1573817965193855018",
   "chat": "discord",
   "texto": "🆕 OLX · game boy color\nMega Man III Game Boy Color\n💰 R$ 320\n📍 Manaus, Nova Esperança\nhttps://am.olx.com.br/regiao-de-manaus/games/jogos-de-video-game/mega-man-iii-game-boy-color-1554925401",
@@ -10633,7 +10634,7 @@
   "busca": "nintendo 3ds",
   "status": "ativo",
   "desde": "2026-11-22 03:30",
-  "visto_em": "2026-12-07 10:45",
+  "visto_em": "2026-12-07 12:28",
   "msg_id": "1573903545357303809",
   "chat": "discord",
   "texto": "🚨🚨 URGENTE · NEW 3DS/2DS 🚨🚨\n🆕 OLX · nintendo 3ds\nNew Nintendo 3DS XL Desbloqueado\n💰 R$ 2.400\n📍 Manaus, Santo Antônio\nhttps://am.olx.com.br/regiao-de-manaus/games/consoles-de-video-game/new-nintendo-3ds-xl-desbloqueado-1554963983",
@@ -10651,7 +10652,7 @@
   "busca": "nintendo 3ds",
   "status": "ativo",
   "desde": "2026-11-22 16:25",
-  "visto_em": "2026-12-07 10:45",
+  "visto_em": "2026-12-07 12:28",
   "msg_id": "1574098586311069848",
   "chat": "discord",
   "texto": "🆕 OLX · nintendo 3ds\nNintendo 3DS\n💰 R$ 1.000\n📍 Manaus, Parque 10 de Novembro\nhttps://am.olx.com.br/regiao-de-manaus/games/consoles-de-video-game/nintendo-3ds-1555062756",
@@ -10875,7 +10876,7 @@
   "busca": "nintendo 3ds",
   "status": "ativo",
   "desde": "2026-11-24 01:42",
-  "visto_em": "2026-12-07 10:45",
+  "visto_em": "2026-12-07 12:28",
   "msg_id": "1574600995080511559",
   "chat": "discord",
   "texto": "🆕 OLX · nintendo 3ds\n3Ds Old Fire Flame\n💰 R$ 1.200\n📍 Manaus, Alvorada\nhttps://am.olx.com.br/regiao-de-manaus/games/consoles-de-video-game/3ds-old-fire-flame-1555463161",
@@ -11364,7 +11365,7 @@
   "busca": "game boy advance",
   "status": "ativo",
   "desde": "2026-11-27 13:12",
-  "visto_em": "2026-12-07 10:45",
+  "visto_em": "2026-12-07 12:28",
   "msg_id": "1575861892457697461",
   "chat": "discord",
   "texto": "🆕 OLX · ps1\nR36S Video Game Portátil Retrô PS1 Super Nintendo GBA\n💰 R$ 210\n📍 Manaus, Cidade Nova\nhttps://am.olx.com.br/regiao-de-manaus/games/consoles-de-video-game/r36s-video-game-portatil-retro-ps1-super-nintendo-gba-1556447372",
@@ -11533,7 +11534,7 @@
   "busca": "nintendo ds lite",
   "status": "ativo",
   "desde": "2026-11-28 05:12",
-  "visto_em": "2026-12-07 10:45",
+  "visto_em": "2026-12-07 12:28",
   "msg_id": "1576103564672110843",
   "chat": "discord",
   "texto": "🆕 OLX · nintendo ds lite\nNINTENDO DS XL DESBLOQUEADO NA CAIXA\n💰 R$ 1.400\n📍 Manaus, Redenção\nhttps://am.olx.com.br/regiao-de-manaus/games/consoles-de-video-game/nintendo-ds-xl-desbloqueado-na-caixa-1556704870",
@@ -11551,7 +11552,7 @@
   "busca": "nintendo dsi",
   "status": "ativo",
   "desde": "2026-11-28 08:51",
-  "visto_em": "2026-12-07 10:45",
+  "visto_em": "2026-12-07 12:28",
   "msg_id": "1576158630091169905",
   "chat": "discord",
   "texto": "🆕 OLX · nintendo dsi\nNintendo dsi\n💰 R$ 420\n📍 Manaus, Alvorada\nhttps://am.olx.com.br/regiao-de-manaus/games/consoles-de-video-game/nintendo-dsi-1556722771",
@@ -11794,7 +11795,7 @@
   "busca": "ps1",
   "status": "ativo",
   "desde": "2026-11-30 10:57",
-  "visto_em": "2026-12-07 10:45",
+  "visto_em": "2026-12-07 12:28",
   "msg_id": "1576915127213760563",
   "chat": "discord",
   "texto": "🆕 OLX · ps1\nVendo PS1 Baby original e completo\n💰 R$ 900\n📍 Manaus, Santa Etelvina\nhttps://am.olx.com.br/regiao-de-manaus/games/consoles-de-video-game/vendo-ps1-baby-original-e-completo-1557114737",
@@ -11886,7 +11887,7 @@
   "busca": "nintendo 3ds",
   "status": "ativo",
   "desde": "2026-11-30 19:13",
-  "visto_em": "2026-12-07 10:45",
+  "visto_em": "2026-12-07 12:28",
   "msg_id": "1577039865940414508",
   "chat": "discord",
   "texto": "🚨🚨 URGENTE · NEW 3DS/2DS 🚨🚨\n🆕 OLX · nintendo 3ds\nnew nintendo 3ds xl\n💰 R$ 2.200\n📍 Manaus, Nossa Senhora das Graças\nhttps://am.olx.com.br/regiao-de-manaus/games/consoles-de-video-game/new-nintendo-3ds-xl-1557279840",
@@ -12203,7 +12204,7 @@
   "busca": "nintendo 3ds",
   "status": "ativo",
   "desde": "2026-12-03 16:57",
-  "visto_em": "2026-12-07 10:45",
+  "visto_em": "2026-12-07 12:28",
   "msg_id": "1578092902989561878",
   "chat": "discord",
   "texto": "🆕 OLX · nintendo 3ds\nVENDO NINTENDO 3DS\n💰 R$ 900\n📍 Manaus, Mauazinho\nhttps://am.olx.com.br/regiao-de-manaus/games/consoles-de-video-game/vendo-nintendo-3ds-1558202533",
@@ -12409,7 +12410,7 @@
   "busca": "nintendo 3ds",
   "status": "ativo",
   "desde": "2026-12-04 22:59",
-  "visto_em": "2026-12-07 10:45",
+  "visto_em": "2026-12-07 12:28",
   "msg_id": "1578546333034225847",
   "chat": "discord",
   "texto": "🆕 OLX · nintendo 3ds\nServiço de 3ds\n💰 preço não informado\n📍 Manaus, Lago Azul\nhttps://am.olx.com.br/regiao-de-manaus/servicos/servico-de-3ds-1558576814",
@@ -12427,7 +12428,7 @@
   "busca": "nintendo dsi",
   "status": "ativo",
   "desde": "2026-12-05 12:33",
-  "visto_em": "2026-12-07 10:45",
+  "visto_em": "2026-12-07 12:28",
   "msg_id": "1578751219613044791",
   "chat": "discord",
   "texto": "🆕 OLX · nintendo dsi\nNintendo DSi XL + R4\n💰 R$ 1.000\n📍 Manaus, Alvorada\nhttps://am.olx.com.br/regiao-de-manaus/games/consoles-de-video-game/nintendo-dsi-xl-r4-1558665572",
@@ -12464,7 +12465,7 @@
   "busca": "ps2",
   "status": "ativo",
   "desde": "2026-12-05 16:54",
-  "visto_em": "2026-12-07 10:45",
+  "visto_em": "2026-12-07 12:28",
   "msg_id": "1578816889344499797",
   "chat": "discord",
   "texto": "🆕 OLX · ps2\nVende se PS2 desbloqueado com vários jogos ZAP *\n💰 R$ 350\n📍 Manaus, Alvorada\nhttps://am.olx.com.br/regiao-de-manaus/games/consoles-de-video-game/vende-se-ps2-desbloqueado-com-varios-jogos-zap-1558725891",
@@ -12482,7 +12483,7 @@
   "busca": "ps2",
   "status": "ativo",
   "desde": "2026-12-05 18:14",
-  "visto_em": "2026-12-07 10:45",
+  "visto_em": "2026-12-07 12:28",
   "msg_id": "1578836933164138528",
   "chat": "discord",
   "texto": "🆕 OLX · ps2\nPS2 com 150 jogos + conversor HDMI\n💰 R$ 480\n📍 Manaus, Alvorada\nhttps://am.olx.com.br/regiao-de-manaus/games/consoles-de-video-game/ps2-com-150-jogos-conversor-hdmi-1558752238",
@@ -12538,7 +12539,7 @@
   "busca": "nintendo dsi",
   "status": "ativo",
   "desde": "2026-12-05 22:31",
-  "visto_em": "2026-12-07 10:45",
+  "visto_em": "2026-12-07 12:28",
   "msg_id": "1578901548019355743",
   "chat": "discord",
   "texto": "🆕 OLX · nintendo dsi\nNintendo DSi XL Original + 12 Jogos Físicos + Carregador e Canetinha - Completo<br>.\n💰 R$ 1.350\n📍 Manaus, Tarumã\nhttps://am.olx.com.br/regiao-de-manaus/games/consoles-de-video-game/nintendo-dsi-xl-original-12-jogos-fisicos-carregador-e-canetinha-completo-br-1558798961",
@@ -12561,7 +12562,7 @@
   "chat": "discord",
   "texto": "🔥🔥🔥 OFERTA BOA · Wii U 🔥🔥🔥\n(teto da tabela: R$ 500)\nOLX · WiiU Controle Pro Original [Nova Cidade]\n💰 R$ 350\n📍 Manaus, Nova Cidade\nhttps://am.olx.com.br/regiao-de-manaus/games/consoles-de-video-game/wiiu-controle-pro-original-nova-cidade-1383751160",
   "foto": true,
-  "checado_em": "2026-12-07 08:56"
+  "checado_em": "2026-12-07 12:27"
  },
  "olx:1558953805": {
   "id": "olx:1558953805",
@@ -12593,7 +12594,7 @@
   "busca": "nintendo 3ds",
   "status": "ativo",
   "desde": "2026-12-06 17:50",
-  "visto_em": "2026-12-07 10:45",
+  "visto_em": "2026-12-07 12:28",
   "msg_id": "1579193220288618547",
   "chat": "discord",
   "texto": "🆕 OLX · nintendo 3ds\nnintendo 3ds Xl no precinho\n💰 R$ 1.100\n📍 Manaus, São Lázaro\nhttps://am.olx.com.br/regiao-de-manaus/games/consoles-de-video-game/nintendo-3ds-xl-no-precinho-1558960187",
@@ -12611,7 +12612,7 @@
   "busca": "🔥 ofertas",
   "status": "ativo",
   "desde": "2026-12-06 23:57",
-  "visto_em": "2026-12-07 10:45",
+  "visto_em": "2026-12-07 12:28",
   "msg_id": "1579285775013515389",
   "chat": "discord",
   "texto": "🔥🔥🔥 OFERTA BOA · Switch OLED 🔥🔥🔥\n(teto da tabela: R$ 1.500)\nOLX · Nintendo Switch Oled\n💰 R$ 1.300\n📍 Manaus, São Lázaro\nhttps://am.olx.com.br/regiao-de-manaus/games/consoles-de-video-game/nintendo-switch-oled-1559029372",
@@ -12629,7 +12630,7 @@
   "busca": "nintendo 3ds",
   "status": "ativo",
   "desde": "2026-12-07 00:12",
-  "visto_em": "2026-12-07 10:45",
+  "visto_em": "2026-12-07 12:28",
   "msg_id": "1579289588424507454",
   "chat": "discord",
   "texto": "🆕 OLX · nintendo 3ds\nNintendo 3DS\n💰 R$ 1.000\n📍 Manaus, Nova Cidade\nhttps://am.olx.com.br/regiao-de-manaus/games/consoles-de-video-game/nintendo-3ds-1559029874",
@@ -12647,7 +12648,24 @@
   "busca": "nintendo ds lite",
   "status": "ativo",
   "desde": "2026-12-07 00:27",
-  "visto_em": "2026-12-07 10:45",
+  "visto_em": "2026-12-07 12:28",
   "checado_em": "2026-12-07 09:11"
+ },
+ "olx:1559085430": {
+  "id": "olx:1559085430",
+  "titulo": "Nintendo 3DS Azul",
+  "preco": 1200.0,
+  "local": "Manaus, Da Paz",
+  "url": "https://am.olx.com.br/regiao-de-manaus/games/consoles-de-video-game/nintendo-3ds-azul-1559085430",
+  "img": "https://img.olx.com.br/images/17/174674358684423.jpg",
+  "site": "OLX",
+  "busca": "nintendo 3ds",
+  "status": "ativo",
+  "desde": "2026-12-07 12:28",
+  "visto_em": "2026-12-07 12:28",
+  "msg_id": "1579474681180983316",
+  "chat": "discord",
+  "texto": "🆕 OLX · nintendo 3ds\nNintendo 3DS Azul\n💰 R$ 1.200\n📍 Manaus, Da Paz\nhttps://am.olx.com.br/regiao-de-manaus/games/consoles-de-video-game/nintendo-3ds-azul-1559085430",
+  "foto": true
  }
 }
